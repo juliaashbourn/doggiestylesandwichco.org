@@ -1,128 +1,130 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doggie Style Sandwich Co | Bold Flavors, Better Bites</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Inter:wght@300;400;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; }
+        .logo-font { font-family: 'Fugaz One', cursive; }
+        .hero-pattern { background-color: #ffde59; background-image: radial-gradient(#ffbd59 1.5px, transparent 1.5px); background-size: 30px 30px; }
+        .text-outline { -webkit-text-stroke: 1.5px #000; color: transparent; }
+        .card-pop { transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .card-pop:hover { transform: scale(1.03) rotate(1deg); }
+    </style>
 </head>
-<body>
+<body class="selection:bg-yellow-400 selection:text-black">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <nav class="fixed w-full z-50 bg-white border-b-4 border-black py-4 px-6 flex justify-between items-center">
+        <div class="logo-font text-3xl tracking-tighter text-black">DOGGIE<span class="text-yellow-500">STYLE</span></div>
+        <div class="hidden lg:flex space-x-8 font-extrabold uppercase text-sm tracking-tighter">
+            <a href="#home" class="hover:text-yellow-500 transition">The Joint</a>
+            <a href="#menu" class="hover:text-yellow-500 transition">The Eats</a>
+            <a href="#catering" class="hover:text-yellow-500 transition">Groups</a>
+            <a href="#privacy" class="hover:text-yellow-500 transition">Legal</a>
+            <a href="#contact" class="bg-black text-white px-6 py-2 border-2 border-black hover:bg-yellow-400 hover:text-black transition">Order Now</a>
+        </div>
+    </nav>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <section id="home" class="min-h-screen hero-pattern flex items-center pt-20 px-6 lg:px-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center w-full">
+            <div class="space-y-6">
+                <span class="inline-block bg-black text-white px-4 py-1 font-black uppercase text-xs">Brookings Original</span>
+                <h1 class="logo-font text-6xl md:text-8xl leading-none text-black">CRAVEABLE <br> <span class="text-outline">SANDWICHES</span></h1>
+                <p class="text-xl font-medium text-black/80 max-w-lg leading-relaxed">Doggie Style Sandwich Co LLC brings a bold twist to classic submarines. Hand-crafted, toasted to perfection, and served with a side of Brookings attitude.</p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#menu" class="bg-black text-white text-lg px-10 py-4 font-black rounded-lg hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all">SEE THE MENU</a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1550507992-06316bb89f27?auto=format&fit=crop&q=80&w=1000" class="rounded-3xl border-8 border-black shadow-[20px_20px_0px_0px_rgba(0,0,0,1)]" alt="Gourmet Sandwich">
+            </div>
+        </div>
+    </section>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+    <section id="menu" class="py-32 px-6 lg:px-20 bg-white">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+            <h2 class="logo-font text-5xl">TOP PICK SUBS</h2>
+            <p class="text-stone-500 font-bold max-w-xs">Hand-built sandwiches using only premium cuts and fresh-baked rolls.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="card-pop bg-stone-100 p-6 rounded-2xl border-2 border-black">
+                <img src="https://images.unsplash.com/photo-1592415499556-74fcb9f18667?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover rounded-xl mb-6 border-2 border-black" alt="Classic Sub">
+                <h3 class="font-black text-2xl mb-2">THE BROOKINGS BEAST</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">Roast beef, melted provolone, sautéed onions, and our signature spicy "doggie" sauce.</p>
+            </div>
+            <div class="card-pop bg-yellow-400 p-6 rounded-2xl border-2 border-black">
+                <img src="https://images.unsplash.com/photo-1539252554453-80ab65ce3586?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover rounded-xl mb-6 border-2 border-black" alt="Italian">
+                <h3 class="font-black text-2xl mb-2">ISLAND STYLE CLUB</h3>
+                <p class="text-sm text-black/80 leading-relaxed">Triple-decked turkey, crispy bacon, avocado, and pineapple-infused aioli on toasted sourdough.</p>
+            </div>
+            <div class="card-pop bg-stone-100 p-6 rounded-2xl border-2 border-black">
+                <img src="https://images.unsplash.com/photo-1521390188846-e2a3f9745b6f?auto=format&fit=crop&q=80&w=600" class="w-full h-64 object-cover rounded-xl mb-6 border-2 border-black" alt="Veggie">
+                <h3 class="font-black text-2xl mb-2">THE GREEN BITE</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">Roasted peppers, baby spinach, marinated artichokes, and herb-whipped feta cheese.</p>
+            </div>
+        </div>
+    </section>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+    <section id="catering" class="py-24 bg-black text-white px-6 lg:px-20 overflow-hidden relative">
+        <div class="max-w-4xl relative z-10">
+            <h2 class="logo-font text-5xl mb-8">FEED THE PACK</h2>
+            <p class="text-2xl font-light mb-10 text-stone-400">Whether it’s a corporate meeting or a backyard party, Doggie Style Sandwich Co LLC handles the catering so you can enjoy the vibe. We offer custom platters and boxed lunches for any group size.</p>
+            <ul class="grid md:grid-cols-2 gap-4 mb-12 font-bold text-yellow-400">
+                <li>★ Corporate Boxed Lunches</li>
+                <li>★ Custom Sub Platters</li>
+                <li>★ Fresh Salad Bowls</li>
+                <li>★ Locally Sourced Sides</li>
+            </ul>
+            <a href="mailto:contact@doggiestylesandwichco.org" class="inline-block bg-yellow-500 text-black px-12 py-5 font-black text-xl rounded-full hover:bg-white transition-colors">BOOK CATERING</a>
+        </div>
+        <div class="absolute right-0 bottom-0 opacity-20 hidden lg:block">
+            <h1 class="text-[300px] font-black tracking-tighter leading-none select-none">DOGGIE</h1>
+        </div>
+    </section>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
-    </div>
-  </section>
+    <section id="privacy" class="py-24 bg-stone-50 px-6 lg:px-20">
+        <div class="max-w-4xl mx-auto border-t-4 border-black pt-16">
+            <h2 class="logo-font text-3xl mb-8">DATA PRIVACY & COMPLIANCE</h2>
+            <div class="bg-white p-8 rounded-xl border-2 border-black h-64 overflow-y-scroll text-xs text-stone-500 space-y-4">
+                <p><strong>Effective Date: May 10, 2026</strong></p>
+                <p>Doggie Style Sandwich Co LLC ("we," "us," or "our") respects the privacy of our customers. This Privacy Policy describes how we collect, use, and share information when you visit our website or use our mobile services.</p>
+                <p><strong>1. Information We Collect:</strong> We collect personal identifiers such as name, email address, and phone number when provided through our contact forms or online ordering system. This is used solely for order processing and customer inquiries.</p>
+                <p><strong>2. Third-Party Services:</strong> We may use third-party analytics to improve our service. These partners do not have access to your sensitive financial data. We do not sell user data to third parties.</p>
+                <p><strong>3. Security:</strong> We implement standard encryption and administrative measures to protect your data against unauthorized access.</p>
+            </div>
+        </div>
+    </section>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+    <footer id="contact" class="bg-white border-t-8 border-black pt-24 pb-12 px-6 lg:px-20">
+        <div class="grid lg:grid-cols-2 gap-20">
+            <div>
+                <h4 class="logo-font text-4xl mb-6 tracking-tighter">GET IN TOUCH</h4>
+                <div class="space-y-4">
+                    <p class="text-3xl font-black">Email: <a href="mailto:contact@doggiestylesandwichco.org" class="text-yellow-500 hover:underline">contact@doggiestylesandwichco.org</a></p>
+                    <p class="text-3xl font-black">Phone: <a href="tel:6675278993" class="text-yellow-500 hover:underline">667-527-8993</a></p>
+                </div>
+            </div>
+            <div class="lg:text-right">
+                <p class="font-black text-sm uppercase tracking-widest text-stone-400 mb-4">Official Headquarters</p>
+                <p class="text-2xl font-bold leading-tight">
+                    114 Tanbark Rd Brookings,<br>
+                    OR, 97415-9036<br>
+                    United States
+                </p>
+            </div>
+        </div>
+        <div class="mt-24 pt-8 border-t border-stone-200 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="font-black text-xs uppercase tracking-widest">&copy; 2026 DOGGIE STYLE SANDWICH CO LLC</p>
+            <div class="flex gap-6 text-[10px] font-black uppercase tracking-widest">
+                <span>Terms of Service</span>
+                <span>Nutrition Guide</span>
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
